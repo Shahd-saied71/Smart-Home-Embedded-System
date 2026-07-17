@@ -73,4 +73,3 @@ Smart-Home-Embedded-System
 ## Author
 
 **Shahd Saied**
-**Ahmed Amir**
